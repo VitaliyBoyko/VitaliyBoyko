@@ -11,7 +11,7 @@ Adobe Commerce architect and Magento developer focused on large B2B projects, de
 - Commercial Magento and NetSuite projects for The Cary Company
 - Expanding automated test coverage with Cypress and Playwright
 - Integrating AI into the development workflow to improve code quality, connect testing processes, and speed up delivery
-- Building Seq-powered observability and MCP tooling to enhance AI development workflows for large commercial projects
+- Building [MageLens](https://magelens.dev) to help Magento teams find gaps in end-to-end test coverage and use AI to generate tests for uncovered workflows
 - Maintaining the [Magento plugin for PhpStorm on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/8024) in my spare time
 
 ## 📈 Selected Impact
