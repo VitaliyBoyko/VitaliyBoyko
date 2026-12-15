@@ -38,7 +38,7 @@ Adobe Commerce architect and Magento developer focused on large B2B projects, de
   <tr>
     <td width="96" align="center">
       <a href="https://github.com/MageLens/MageLens">
-        <img src="https://github.com/MageLens/MageLens/raw/main/assets/magelens.svg" alt="MageLens" width="72">
+        <img src="https://raw.githubusercontent.com/MageLens/MageLens/main/compose/assets/magelens.svg" alt="MageLens" width="72">
       </a>
     </td>
     <td>
