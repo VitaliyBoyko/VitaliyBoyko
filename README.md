@@ -236,7 +236,7 @@ Adobe Commerce architect and Magento developer focused on large B2B projects, de
 - My dad wanted me to be a "Real Man" so bad that I became a developer instead. 😄
 
 ### 📊 GitHub Stats
-![GitHub Stats](./profile/stats-51943276791.svg)
+![GitHub Stats](./profile/stats-52104678010.svg)
 
 ## ☕ Support Me
 
